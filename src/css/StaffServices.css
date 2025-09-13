@@ -1,0 +1,44 @@
+.staff-services-page {
+    font-family: Arial, sans-serif;
+  }
+  
+  .staff-services {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .staff-services h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+  }
+  
+  .staff-services table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .staff-services th,
+  .staff-services td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+  }
+  
+  .staff-services th {
+    background-color: #34495e;
+    color: white;
+  }
+  
+  .staff-services tr:nth-child(even) {
+    background-color: #f8f8f8;
+  }
+  
+  .staff-services tr:hover {
+    background-color: #f1f1f1;
+  }
+  

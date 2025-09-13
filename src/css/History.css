@@ -1,0 +1,182 @@
+/* ---------------------- SAME TOP PART BUT NO GAP ---------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* ---------------------- Navbar ---------------------- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #1f1f1f;
+  padding: 10px 30px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+}
+
+.navbar ul li {
+  margin-left: 15px; /* small, consistent spacing */
+}
+
+.navbar ul li:first-child {
+  margin-left: 0; /* no margin on the first item */
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 12px;
+  transition: background 0.3s ease;
+  border-radius: 4px;
+}
+
+.navbar ul li a:hover {
+  background-color: #333;
+}
+
+/* ---------------------- Booking Status Section ---------------------- */
+.booking-status {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.booking-status h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #111;
+}
+
+.status-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.status-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  font-size: 1rem;
+}
+
+.status-table td:first-child {
+  font-weight: bold;
+  color: #222;
+}
+
+.status {
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.status.pending {
+  background-color: #ffecb3;
+  color: #8a6d3b;
+}
+
+/* ---------------------- Responsive ---------------------- */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    width: 100%;
+    padding-top: 10px;
+  }
+
+  .navbar ul li {
+    width: 100%;
+    margin: 5px 0;
+  }
+
+  .booking-status {
+    padding: 20px;
+  }
+
+  .status-table td {
+    display: block;
+    width: 100%;
+  }
+}
+/* ---------------------- Service History Table ---------------------- */
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 30px auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.history-table th,
+.history-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.history-table th {
+  background-color: #222;
+  color: #fff;
+  font-weight: 600;
+}
+
+.history-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.history-table td {
+  font-size: 0.95rem;
+}
+
+/* Status badges for table */
+.history-table td:last-child {
+  font-weight: bold;
+}
+
+.history-table td:last-child::before {
+  content: "● ";
+}
+
+.history-table td:last-child:contains("Completed") {
+  color: green;
+}
+.history-table td:last-child:contains("Pending") {
+  color: orange;
+}
+
+/* Responsive table */
+@media (max-width: 768px) {
+  .history-table th,
+  .history-table td {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+}

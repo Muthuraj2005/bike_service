@@ -1,0 +1,209 @@
+/* ---------------------- RESET ---------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* ---------------------- Navbar ---------------------- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #1f1f1f, #333);
+  padding: 12px 30px;
+  flex-wrap: wrap;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.logo {
+  height: 50px;
+  object-fit: contain;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+}
+
+.navbar ul li {
+  margin-left: 15px;
+}
+
+.navbar ul li:first-child {
+  margin-left: 0;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 14px;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+}
+
+.navbar ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* ---------------------- Booking Status Section ---------------------- */
+.booking-status {
+  max-width: 900px;
+  margin: 120px auto 50px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.booking-status h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #222;
+  font-weight: 700;
+}
+
+.status-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.status-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #eee;
+  font-size: 1rem;
+}
+
+.status-table td:first-child {
+  font-weight: bold;
+  color: #222;
+}
+
+.status {
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.status.pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+/* ---------------------- About Page Content (Improved) ---------------------- */
+.about {
+  max-width: 1100px;
+  margin: 140px auto 30px auto; /* Keep navbar gap */
+  padding: 40px 30px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* Main Title */
+.about h1 {
+  text-align: center;
+  font-size: 2.7rem;
+  margin-bottom: 35px;
+  color: #111;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  border-bottom: 3px solid #ffd700;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+/* Main Image */
+.about .about-main-img {
+  display: block;
+  margin: 0 auto 35px;
+  max-width: 90%;
+  border-radius: 14px;
+  border: 4px solid #ffd700;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Each About Section */
+.about .about-section {
+  background: #fafafa;
+  padding: 28px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  border: 1px solid #eee;
+  transition: transform 0.2s ease;
+}
+
+.about .about-section:hover {
+  transform: translateY(-3px);
+}
+
+/* Section Headings */
+.about .about-section h2 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #222;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.about .about-section h3 {
+  margin-top: 16px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* Paragraph Text */
+.about .about-section p {
+  margin-top: 10px;
+  color: #555;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  text-align: justify;
+}
+
+/* Icons */
+.about .icon-img {
+  width: 28px;
+  height: 28px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about {
+    padding: 25px 18px;
+  }
+
+  .about h1 {
+    font-size: 2.1rem;
+    margin-bottom: 25px;
+  }
+
+  .about .about-section {
+    padding: 20px;
+  }
+
+  .about .about-section h2 {
+    font-size: 1.4rem;
+  }
+
+  .about .icon-img {
+    width: 22px;
+    height: 22px;
+  }
+}
